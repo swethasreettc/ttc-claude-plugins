@@ -1,0 +1,23 @@
+{
+  "name": "ttc-demo",
+  "owner": {
+    "name": "Toss The Coin"
+  },
+  "metadata": {
+    "description": "Toss the Coin demo marketplace for the AI & Popsicle training session (sample data only).",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ttc-linkedin",
+      "source": "./plugins/ttc-linkedin",
+      "description": "Plan TTC's monthly LinkedIn calendar from last month's analytics, with an approval stop, Canva carousels and HyperFrames videos.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Toss The Coin"
+      },
+      "category": "marketing",
+      "keywords": ["linkedin", "content-calendar", "b2b-marketing", "canva"]
+    }
+  ]
+}

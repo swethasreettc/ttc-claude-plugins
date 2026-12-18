@@ -1,0 +1,9 @@
+{
+  "name": "ttc-linkedin",
+  "version": "1.0.0",
+  "description": "Plan Toss the Coin's monthly LinkedIn calendar from last month's analytics and the TTC project knowledge, stop for approval, then build carousels in Canva and videos with HyperFrames.",
+  "author": {
+    "name": "Toss The Coin"
+  },
+  "keywords": ["linkedin", "content-calendar", "b2b-marketing", "canva"]
+}
